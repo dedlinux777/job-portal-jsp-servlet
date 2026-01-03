@@ -1,0 +1,51 @@
+body {
+	background-color: #00FFFF;
+}
+
+/* Navbar custom buttons */
+.nav-btn {
+	color: #ffffff !important;
+	padding: 6px 14px;
+	border-radius: 6px;
+	transition: all 0.3s ease;
+	font-weight: 500;
+}
+
+/* Hover effect */
+.nav-btn:hover {
+	background-color: #ffffff;
+	color: #2f3ea8 !important;
+	text-decoration: none;
+}
+
+/* Active page (Home) */
+.active-nav {
+	background-color: #ffffff;
+	color: #2f3ea8 !important;
+}
+
+/* Footer styling */
+.footer {
+	background-color: #2f3ea8;
+	color: white;
+	padding: 40px 0;
+}
+
+.footer h5 {
+	font-weight: 600;
+	margin-bottom: 15px;
+}
+
+.footer a {
+	color: #ffffff;
+	text-decoration: none;
+}
+
+.footer a:hover {
+	text-decoration: underline;
+	color: #dcdcdc;
+}
+
+.footer hr {
+	border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
